@@ -9,10 +9,10 @@ namespace AspNetHw11.Controllers
 {
     public class AccountController : Controller
     {
-        private readonly SignInManager<IdentityUser> _signInManager;
-        private readonly UserManager<IdentityUser> _userManager;
+        private readonly SignInManager<ApplicationUser> _signInManager;
+        private readonly UserManager<ApplicationUser> _userManager;
 
-        public AccountController(SignInManager<IdentityUser> signInManager, UserManager<IdentityUser> userManager)
+        public AccountController(SignInManager<ApplicationUser> signInManager, UserManager<ApplicationUser> userManager)
         {
             _signInManager = signInManager;
             _userManager = userManager;
@@ -27,7 +27,7 @@ namespace AspNetHw11.Controllers
 
         [HttpPost("login")]
         [ValidateAntiForgeryToken]
-        public async IActionResult Login(LoginInputModel inputModel)
+        public async Task<IActionResult> Login(LoginInputModel inputModel)
         {
             if (!ModelState.IsValid)
             {
