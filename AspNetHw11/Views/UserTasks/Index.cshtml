@@ -10,7 +10,9 @@
     <a asp-action="Create">Create New</a>
 </p>
 <p>
-    <a asp-action="Logout" asp-controller="Account">Выйти из системы</a>
+    <form asp-controller="Account" asp-action="Logout" method="post">
+        <button type="submit" class="btn btn-link p-0">Выйти из системы</button>
+    </form>
 </p>
 <table class="table">
     <thead>
@@ -39,10 +41,12 @@
             <td>
                 @Html.DisplayFor(modelItem => item.IsDone)
             </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.Id">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
-            </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Details</a> |
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-link p-0 text-danger">Delete</button>
+                    </form>
+                </td>
         </tr>
 }
     </tbody>
