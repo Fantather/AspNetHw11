@@ -1,8 +1,8 @@
 ﻿using AspNetHw11.Data;
 using AspNetHw11.Mappers;
 using AspNetHw11.Models.Domain;
-using AspNetHw11.Models.Domain.UserTask.ViewModels;
-using AspNetHw11.Models.ViewModels;
+using AspNetHw11.Models.UserTask.InputModels;
+using AspNetHw11.Models.UserTask.ViewModels;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -60,7 +60,7 @@ namespace AspNetHw11.Controllers
                 return NotFound();
             }
 
-            return View(targetTask.ToInputModel());
+            return View(targetTask.ToEditModel());
         }
 
         [HttpPost]

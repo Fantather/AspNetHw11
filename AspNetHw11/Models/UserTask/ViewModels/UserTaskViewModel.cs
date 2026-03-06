@@ -1,4 +1,4 @@
-﻿namespace AspNetHw11.Models.Domain.UserTask.ViewModels
+﻿namespace AspNetHw11.Models.UserTask.ViewModels
 {
     public record class UserTaskViewModel(string Title, string Description, bool IsDone);
 }

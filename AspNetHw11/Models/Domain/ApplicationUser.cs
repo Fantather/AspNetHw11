@@ -2,5 +2,5 @@
 
 namespace AspNetHw11.Models.Domain
 {
-    public class User : IdentityUser;
+    public class ApplicationUser : IdentityUser;
 }

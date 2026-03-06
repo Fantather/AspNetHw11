@@ -1,6 +1,7 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using AspNetHw11.Models.UserTask.InputModels.Base;
+using System.ComponentModel.DataAnnotations;
 
-namespace AspNetHw11.Models.Domain.UserTask.InputModels
+namespace AspNetHw11.Models.UserTask.InputModels
 {
     public class UserTaskEditInputModel : UserTaskInputModelBase
     {

@@ -5,9 +5,9 @@ namespace AspNetHw11.Mappers
 {
     public static class UserMappingExtensions
     {
-        public static User ToDomain(this RegisterInputModel inputModel)
+        public static ApplicationUser ToDomain(this RegisterInputModel inputModel)
         {
-            return new User
+            return new ApplicationUser
             {
                 UserName = inputModel.UserName,
                 Email = inputModel.Email

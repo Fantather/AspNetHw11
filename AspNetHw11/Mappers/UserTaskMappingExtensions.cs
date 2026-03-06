@@ -1,4 +1,6 @@
 ﻿using AspNetHw11.Models.Domain;
+using AspNetHw11.Models.UserTask.InputModels;
+using AspNetHw11.Models.UserTask.ViewModels;
 
 namespace AspNetHw11.Mappers
 {
@@ -22,13 +24,14 @@ namespace AspNetHw11.Mappers
             };
         }
 
-        public static UserTaskInputModel ToInputModel(this UserTask task)
+        public static UserTaskEditInputModel ToEditModel(this UserTask task)
         {
-            return new UserTaskInputModel(
-                task.Id,
-                task.Title,
-                task.Description
-            );
+            return new UserTaskEditInputModel
+            {
+                Id = task.Id,
+                Title = task.Title,
+                Description = task.Description
+            };
         }
     }
 }

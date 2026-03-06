@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace AspNetHw11.Models.Domain.UserTask.InputModels.Base
+namespace AspNetHw11.Models.UserTask.InputModels.Base
 {
     public abstract class UserTaskInputModelBase
     {
