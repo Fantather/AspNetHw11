@@ -24,7 +24,7 @@ namespace AspNetHw11.Controllers
         {
             return View(await _context.UserTasks
                         .AsNoTracking()
-                        .Select(t => new UserTaskViewModel(t.Title, t.Description, t.IsDone))
+                        .Select(t => new UserTaskViewModel(t.Id, t.Title, t.Description, t.IsDone))
                         .ToListAsync());
         }
 

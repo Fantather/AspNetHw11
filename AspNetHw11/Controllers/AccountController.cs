@@ -3,7 +3,6 @@ using AspNetHw11.Models.Account.InputModels;
 using AspNetHw11.Models.Domain;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity.Pages;
 
 namespace AspNetHw11.Controllers
 {
@@ -18,7 +17,7 @@ namespace AspNetHw11.Controllers
             _userManager = userManager;
         }
 
-
+        [Route("/")]
         [HttpGet("login", Name = "LoginPage")]
         public IActionResult Login()
         {

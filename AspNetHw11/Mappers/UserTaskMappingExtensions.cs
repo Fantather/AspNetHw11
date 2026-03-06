@@ -9,6 +9,7 @@ namespace AspNetHw11.Mappers
         public static UserTaskViewModel ToViewModel(this UserTask task)
         {
             return new UserTaskViewModel(
+                task.Id,
                 task.Title,
                 task.Description,
                 task.IsDone
